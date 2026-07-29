@@ -1,292 +1,299 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mradul Rathore Portfolio</title>
+  <meta chai give rset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mradul Rathore Portfolio</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
 
-<style>
-html { scroll-behavior: smooth; }
-
-body {
-    margin: 0;
-    font-family: 'Inter', sans-serif;
-    background: #020617;
-    color: white;
-    cursor: none;
-}
-
-/* NAVBAR */
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    padding: 20px 40px;
-}
-
-.navbar a {
-    margin-left: 20px;
-    text-decoration: none;
-    color: white;
-}
-
-/* HERO */
-.hero {
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    position: relative;
-}
-
-.hero::before {
-    content: "";
-    position: absolute;
-    width: 700px;
-    height: 300px;
-    background: radial-gradient(circle, rgba(139,92,246,0.6), transparent);
-    filter: blur(100px);
-    top: 40%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
-
-.hero-content {
-    z-index: 2;
-    max-width: 700px;
-}
-
-/* PROFILE IMAGE */
-.profile img {
-    width: 200px ;
-    height: 200px ;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid #a855f7;
-    box-shadow: 0 0 20px #a855f7;
-}
-
-/* TEXT */
-.hero h1 { font-size: 42px; }
-
-.hero span {
-    background: linear-gradient(90deg, #a855f7, #3b82f6);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-.hero p {
-    color: #94a3b8;
-    margin: 15px 0;
-}
-
-/* BUTTONS */
-.btn {
-    padding: 12px 28px;
-    border-radius: 30px;
-    text-decoration: none;
-    margin: 5px;
-    display: inline-block;
-    transition: 0.3s;
-}
-
-.btn-primary {
-    background: linear-gradient(45deg, #a855f7, #3b82f6);
-}
-
-.btn-outline {
-    border: 1px solid #a855f7;
-}
-
-.btn:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 0 20px rgba(168,85,247,0.6);
-}
-
-/* SECTION */
-.section {
-    padding: 60px 20px;
-    text-align: center;
-}
-
-/* CARDS */
-.cards {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.card {
-    background: rgba(255,255,255,0.05);
-    backdrop-filter: blur(10px);
-    padding: 20px;
-    border-radius: 15px;
-    width: 250px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 0 20px #a855f7;
-}
-
-/* SKILLS */
-.skills span {
-    display: inline-block;
-    margin: 8px;
-    padding: 8px 15px;
-    border: 1px solid #a855f7;
-    border-radius: 20px;
-}
-
-/* CONTACT */
-.contact p {
-    margin: 8px 0;
-}
-
-/* CURSOR */
-.cursor {
-    width: 20px;
-    height: 20px;
-    border: 2px solid white;
-    border-radius: 50%;
-    position: fixed;
-    pointer-events: none;
-    transform: translate(-50%, -50%);
-    transition: 0.1s;
-    box-shadow: 0 0 10px #e4e3e6, 0 0 25px #bec2c8;
-    z-index: 9999;
-}
-
-/* REVEAL ANIMATION */
-.reveal {
-    opacity: 0;
-    transform: translateY(50px);
-    transition: 0.6s ease;
-}
-
-.reveal.active {
-    opacity: 1;
-    transform: translateY(0);
-}
-@media (max-width: 768px) {
-
-    .navbar {
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-    }
-
-    .hero {
-        height: auto;
-        padding: 60px 20px;
-    }
-
-    .hero h1 {
-        font-size: 28px;
-    }
-
-    .profile img {
-        width: 140px;
-        height: 140px;
-    }
-
-    .cards {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .card {
-        width: 90%;
-    }
-
-    .cursor {
-        display: none;
+  <style>
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
-        cursor: auto;
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #020617;
+      color: white;
+      cursor: none;
     }
-}
-</style>
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 40px;
+    }
+
+    .navbar a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 700px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(139, 92, 246, 0.6), transparent);
+      filter: blur(100px);
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .hero-content {
+      z-index: 2;
+      max-width: 700px;
+    }
+
+    /* PROFILE IMAGE */
+    .profile img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #a855f7;
+      box-shadow: 0 0 20px #a855f7;
+    }
+
+    /* TEXT */
+    .hero h1 {
+      font-size: 42px;
+    }
+
+    .hero span {
+      background: linear-gradient(90deg, #a855f7, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: #94a3b8;
+      margin: 15px 0;
+    }
+
+    /* BUTTONS */
+    .btn {
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      margin: 5px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(45deg, #a855f7, #3b82f6);
+    }
+
+    .btn-outline {
+      border: 1px solid #a855f7;
+    }
+
+    .btn:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(168, 85, 247, 0.6);
+    }
+
+    /* SECTION */
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    /* CARDS */
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      padding: 20px;
+      border-radius: 15px;
+      width: 250px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 20px #a855f7;
+    }
+
+    /* SKILLS */
+    .skills span {
+      display: inline-block;
+      margin: 8px;
+      padding: 8px 15px;
+      border: 1px solid #a855f7;
+      border-radius: 20px;
+    }
+
+    /* CONTACT */
+    .contact p {
+      margin: 8px 0;
+    }
+
+    /* CURSOR */
+    .cursor {
+      width: 20px;
+      height: 20px;
+      border: 2px solid white;
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: 0.1s;
+      box-shadow: 0 0 10px #e4e3e6, 0 0 25px #bec2c8;
+      z-index: 9999;
+    }
+
+    /* REVEAL ANIMATION */
+    .reveal {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 768px) {
+
+      .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .hero {
+        height: auto;
+        padding: 60px 20px;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      .profile img {
+        width: 140px;
+        height: 140px;
+      }
+
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card {
+        width: 90%;
+      }
+
+      .cursor {
+        display: none;
+      }
+
+      body {
+        cursor: auto;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<nav class="navbar">
+  <nav class="navbar">
     <h2>Portfolio</h2>
     <div>
-        <a href="#hero">Home</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-        <a href="Mradul Resume.pdf">Resume</a>
+      <a href="#hero">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a href="Mradul Resume.pdf">Resume</a>
     </div>
-</nav>
+  </nav>
 
-<section id="hero" class="hero reveal">
+  <section id="hero" class="hero reveal">
     <div class="hero-content">
-        <div class="profile">
-<img src="profile image .jpeg" alt="Mradul Rathore">
-        </div>
+      <div class="profile">
+        <img src="2.jpeg" alt="Mradul Rathore">
+      </div>
 
-        <h1>Hello, I’m <span>Mradul Rathore</span></h1>
-        <p>Frontend Developer & Problem Solver 🚀</p>
+      <h1>Hello, I’m <span>Mradul Rathore</span></h1>
+      <p>Frontend Developer & Problem Solver 🚀</p>
 
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="#contact" class="btn btn-outline">Contact</a>
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-outline">Contact</a>
     </div>
-</section>
+  </section>
 
-<section id="projects" class="section reveal">
+  <section id="projects" class="section reveal">
     <h2>Projects</h2>
     <div class="cards">
-        <div class="card"><a href="https://weather-app-gray-three-61.vercel.app/">Weather App 🌦️</a></div>
-        <div class="card"><a href="https://mradul123-tech.github.io/GDG-Devfest-2026-SUI/">GDG Website 🌐</a> </div>
-        <div class="card"><a href="https://mradul123-tech.github.io/MyPortfolio-/">Portfolio 💻</a></div>
+      <div class="card"><a href="https://weather-app-gray-three-61.vercel.app/">Weather App 🌦️</a></div>
+      <div class="card"><a href="https://mradul123-tech.github.io/GDG-Devfest-2026-SUI/">GDG Website 🌐</a> </div>
+      <div class="card"><a href="https://mradul123-tech.github.io/MyPortfolio-/">Portfolio 💻</a></div>
     </div>
-</section>
+  </section>
 
-<section id="skills" class="section reveal">
+  <section id="skills" class="section reveal">
     <h2>Skills</h2>
     <div class="skills">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript (Learning)</span>
-        <span>React (Learning)</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript (Learning)</span>
+      <span>React (Learning)</span>
     </div>
-</section>
+  </section>
 
-<section id="contact" class="section contact reveal">
+  <section id="contact" class="section contact reveal">
     <h2><a href="www.linkedin.com/in/
 mradul-rathore-842703328">LinkdIn</a></h2>
     <p>Email : mradulrathore903@gmail.com</p>
-    <p>Phone : +91 7049596357</p>
-</section>
+    <p>Phone : +91 8602412585</p>
+  </section>
 
-<div class="cursor"></div>
+  <div class="cursor"></div>
 
-<script>
-// cursor
-const cursor = document.querySelector(".cursor");
-document.addEventListener("mousemove", e => {
-    cursor.style.left = e.clientX + "px";
-    cursor.style.top = e.clientY + "px";
-});
-
-// reveal
-const reveals = document.querySelectorAll(".reveal");
-window.addEventListener("scroll", () => {
-    reveals.forEach(el => {
-        if (el.getBoundingClientRect().top < window.innerHeight - 100) {
-            el.classList.add("active");
-        }
+  <script>
+    // cursor
+    const cursor = document.querySelector(".cursor");
+    document.addEventListener("mousemove", e => {
+      cursor.style.left = e.clientX + "px";
+      cursor.style.top = e.clientY + "px";
     });
-});
-</script>
+
+    // reveal
+    const reveals = document.querySelectorAll(".reveal");
+    window.addEventListener("scroll", () => {
+      reveals.forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+          el.classList.add("active");
+        }
+      });
+    });
+  </script>
 
 </body>
+
 </html>
